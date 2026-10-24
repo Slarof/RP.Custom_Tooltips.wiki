@@ -1,6 +1,4 @@
-Welcome to the RP.Custom_Tooltips wiki!
-
-### Применение
+## Применение
 | Значение | Пример команд |
 | - | - |
 | white | `/give @s white_dye[minecraft:tooltip_style='white']` |
